@@ -1,0 +1,144 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Page Header */
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* Post Cards */
+.post {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px auto;
+    width: 50%;
+    max-width: 500px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+/* Username Styling */
+.user {
+    color: #2c3e50;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+/* Post Content */
+.content {
+    color: #666;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+/* Links & Buttons */
+a, button {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 5px;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+a {
+    background-color: #3498db;
+    color: white;
+}
+
+a:hover {
+    background-color: #2980b9;
+}
+
+/* Delete Button */
+form button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #c0392b;
+}
+
+/* Create New Post Link */
+a[href*="new"] {
+    background-color: #27ae60;
+}
+
+a[href*="new"]:hover {
+    background-color: #219150;
+}
+
+/* Edit Post Form */
+.edit-container {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 50px auto;
+    width: 50%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.edit-container h2 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.edit-container p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Textarea Styling */
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 2px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
